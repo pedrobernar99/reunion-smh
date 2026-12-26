@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 años · Reunión Santa María de la Hispanidad</title>
+<meta name="description" content="Reunión de antiguos alumnos del Colegio Santa María de la Hispanidad, 10 años después. Sábado 1 de mayo de 2027 en el Camping La Alameda. Apúntate aquí.">
+<meta property="og:title" content="10 años después · Reunión Santa María de la Hispanidad">
+<meta property="og:description" content="Sábado 1 de mayo · Camping La Alameda · Comida y bebida. Apúntate (y trae a quien quieras 👀).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Montserrat:wght@500;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#000064;--blue:#009AFF;--sky:#74C8FF;--sun:#FFC72C;--red:#E3262E;--paper:#F8F8F8;--ink:#14143a;--grey:#54595F}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Roboto,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.05;margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.script{font-family:"Marck Script",cursive;font-weight:400}
+
+/* nav */
+nav{position:absolute;inset:0 0 auto;z-index:3}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+nav b{color:#fff;font:800 15px Montserrat,sans-serif;letter-spacing:.02em}
+nav a.btn{padding:10px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;padding:110px 0 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center}
+.kicker{font-size:34px;color:var(--sky);margin:0 0 4px}
+.hero h1{font-size:clamp(46px,8vw,92px);font-weight:800}
+.hero h1 span{color:var(--blue)}
+.lead{font-size:19px;max-width:30em;color:#dfe6ff;margin:20px 0 28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px;padding:0;list-style:none}
+.facts li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 16px;font-weight:500;font-size:15px}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font:700 17px Montserrat,sans-serif;padding:16px 30px;border-radius:999px;border:0;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{background:#0084dc;transform:translateY(-2px)}
+.btn:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.5)}
+.art svg{display:block;width:100%;height:auto}
+.waves{display:block;width:100%;height:70px;margin-top:-1px}
+
+/* sections */
+section{padding:72px 0}
+.label{font:700 15px Montserrat,sans-serif;color:var(--blue);margin:0 0 10px}
+h2{font-size:clamp(32px,4.6vw,48px);color:var(--navy);margin-bottom:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
+.card{background:var(--paper);border-radius:22px;padding:28px}
+.card .big{font:800 34px Montserrat,sans-serif;color:var(--navy);margin:0 0 6px}
+.card p{margin:0;color:var(--grey)}
+.card h3{font-size:20px;color:var(--navy);margin:0 0 8px}
+
+.welcome{background:var(--sky);color:var(--navy)}
+.welcome .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.welcome h2{color:var(--navy)}
+.welcome p{font-size:19px;margin:0 0 14px}
+.who{display:grid;gap:14px}
+.who div{background:#fff;border-radius:20px;padding:18px 22px;display:flex;gap:16px;align-items:center;font-weight:500}
+.who .e{font-size:34px;line-height:1}
+.who small{display:block;color:var(--grey);font-weight:400}
+
+.price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:6px 0 10px}
+.price b{font:800 clamp(52px,9vw,88px) Montserrat,sans-serif;color:var(--navy);line-height:1}
+.price span{font-size:20px;color:var(--grey)}
+.note{font-size:15px;color:var(--grey);max-width:44em}
+
+/* form */
+.signup{background:var(--navy);color:#fff}
+.signup .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start}
+.signup h2{color:#fff}
+.signup .label{color:var(--sky)}
+.signup p{color:#dfe6ff}
+form{background:#fff;color:var(--ink);border-radius:26px;padding:32px;display:grid;gap:22px}
+label.f{display:grid;gap:8px;font:700 15px Montserrat,sans-serif;color:var(--navy)}
+input[type=text],input[type=number]{font:16px Roboto,sans-serif;padding:14px 16px;border:2px solid #dcdcea;border-radius:14px;width:100%;color:var(--ink);background:#fff}
+input[type=text]:focus,input[type=number]:focus{border-color:var(--blue);outline:none}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:10px}
+legend{font:700 15px Montserrat,sans-serif;color:var(--navy);margin-bottom:10px;padding:0}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.choices label{display:flex;align-items:center;gap:10px;border:2px solid #dcdcea;border-radius:14px;padding:14px 16px;cursor:pointer;font-weight:500;min-height:52px}
+.choices input{accent-color:var(--blue);width:20px;height:20px}
+.choices label:has(input:checked){border-color:var(--blue);background:#eef7ff}
+.extra{display:none;gap:16px}
+.extra.on{display:grid}
+.row2{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:12px}
+.hint{font:400 14px Roboto,sans-serif;color:var(--grey)}
+form .btn{width:100%;font-size:18px}
+.msg{border-radius:14px;padding:14px 16px;font-weight:500;display:none}
+.msg.ok{display:block;background:#e6f7ee;color:#0b5a32}
+.msg.err{display:block;background:#fdecec;color:#8a1c1c}
+.done{text-align:center;padding:20px 0}
+.done .e{font-size:54px}
+.done h3{color:var(--navy);font-size:28px;margin:8px 0}
+.signup .done p{color:var(--grey);font-size:16px}
+
+footer{background:#00003d;color:#aab;padding:28px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media(max-width:860px){
+ .hero{padding-top:90px}
+ .hero .wrap,.welcome .wrap,.signup .wrap{grid-template-columns:minmax(0,1fr)}
+ .art{max-width:460px;margin:0 auto}
+ .grid3{grid-template-columns:minmax(0,1fr)}
+ section{padding:56px 0}
+ form{padding:22px}
+}
+@media(max-width:420px){.choices,.row2{grid-template-columns:minmax(0,1fr)}nav .btn{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}#boat{animation:none!important}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-8px) rotate(1.5deg)}}
+#boat{animation:bob 5s ease-in-out infinite;transform-origin:250px 300px}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><b>SM Hispanidad · 10 años</b><a class="btn ghost" href="#apuntate">Apúntate</a></div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker script">¡Volvemos a juntarnos!</p>
+      <h1>10 años <span>después</span></h1>
+      <p class="lead">Han pasado diez años desde que salimos del Santa María de la Hispanidad. Toca vernos las caras otra vez: comida, bebida y todas las historias que no caben en un grupo de WhatsApp.</p>
+      <ul class="facts">
+        <li>📅 Sábado 1 de mayo · desde las 13:00</li>
+        <li>📍 Camping La Alameda</li>
+        <li>🍽️ Comida y bebida</li>
+      </ul>
+      <a class="btn" href="#apuntate">Me apunto</a>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 500 420">
+        <circle cx="390" cy="95" r="58" fill="#FFC72C"/>
+        <g stroke="#FFC72C" stroke-width="7" stroke-linecap="round">
+          <line x1="390" y1="10" x2="390" y2="24"/><line x1="470" y1="95" x2="484" y2="95"/><line x1="447" y1="38" x2="457" y2="28"/><line x1="333" y1="38" x2="323" y2="28"/><line x1="447" y1="152" x2="457" y2="162"/>
+        </g>
+        <g id="boat">
+          <rect x="246" y="70" width="8" height="215" fill="#5a3418"/>
+          <rect x="166" y="125" width="6" height="150" fill="#5a3418"/>
+          <path d="M254 82 Q330 120 312 205 L254 205 Z" fill="#fff"/>
+          <path d="M254 82 Q196 130 206 205 L254 205 Z" fill="#f2f2f2"/>
+          <g stroke="#E3262E" stroke-width="9"><line x1="245" y1="143" x2="280" y2="143"/></g>
+          <line x1="262" y1="122" x2="262" y2="166" stroke="#E3262E" stroke-width="9"/>
+          <path d="M172 140 Q216 172 204 232 L172 232 Z" fill="#fff"/>
+          <path d="M254 70 l26 8 -26 8z" fill="#E3262E"/>
+          <path d="M108 262 L392 262 Q378 322 320 330 L170 330 Q120 320 108 262 Z" fill="#8a4b20"/>
+          <path d="M108 262 L392 262 L388 280 L112 280 Z" fill="#a85d29"/>
+          <g fill="#FFC72C"><circle cx="160" cy="300" r="6"/><circle cx="200" cy="304" r="6"/><circle cx="240" cy="306" r="6"/><circle cx="280" cy="306" r="6"/><circle cx="320" cy="302" r="6"/></g>
+          <path d="M360 262 L410 240 L412 262 Z" fill="#8a4b20"/>
+        </g>
+        <path d="M0 330 Q40 310 80 330 T160 330 T240 330 T320 330 T400 330 T500 330 V420 H0 Z" fill="#009AFF"/>
+        <path d="M0 360 Q40 340 80 360 T160 360 T240 360 T320 360 T400 360 T500 360 V420 H0 Z" fill="#74C8FF"/>
+        <path d="M0 392 Q40 374 80 392 T160 392 T240 392 T320 392 T400 392 T500 392 V420 H0 Z" fill="#fff"/>
+        <text x="40" y="120" font-family="Marck Script, cursive" font-size="52" fill="#74C8FF">10</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section id="info">
+  <div class="wrap">
+    <p class="label">El plan</p>
+    <h2>Un día entero para ponernos al día</h2>
+    <div class="grid3">
+      <div class="card"><p class="big">1 de mayo</p><h3>Sábado, desde las 13:00</h3><p>Llegamos a la hora de comer y de ahí, lo que dure. Reserva el día entero.</p></div>
+      <div class="card"><p class="big">La Alameda</p><h3>Camping La Alameda</h3><p>Hemos reservado un espacio para nosotros, con sitio de sobra para mesas, sol y sobremesa larga.</p></div>
+      <div class="card"><p class="big">Comida + bebida</p><h3>Incluido en el precio</h3><p>Estamos cerrando el menú con el sitio. Si tienes alguna alergia o eres vegetariano, ponlo al apuntarte.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="welcome">
+  <div class="wrap">
+    <div>
+      <p class="label" style="color:var(--navy)">¿Quién puede venir?</p>
+      <h2>Todo el que haya pasado por el cole</h2>
+      <p>Da igual en qué clase estuvieras, si te fuiste antes de acabar o si hace años que no hablas con nadie: si estuviste en el Santa María de la Hispanidad, estás invitado.</p>
+      <p>¿Y si quieres venir acompañado? Parejas, novios, novias… e incluso <b>hijos</b> 👀 Sí, sabemos que alguno ya los tiene. Son todos bienvenidos: solo pon al apuntarte que vas a llevar a alguien, para contar bien las plazas.</p>
+    </div>
+    <div class="who">
+      <div><span class="e">🎒</span><span>Antiguos alumnos<small>De cualquier clase y curso</small></span></div>
+      <div><span class="e">💑</span><span>Parejas<small>Que conozcan por fin a los del cole</small></span></div>
+      <div><span class="e">👶👀</span><span>Hijos<small>Sorpresa… también caben</small></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="precio">
+  <div class="wrap">
+    <p class="label">Precio</p>
+    <h2>Lo que costará, más o menos</h2>
+    <div class="price"><b>25–50 €</b><span>por persona, aproximado</span></div>
+    <p class="note">El precio aún no está cerrado: depende de cuántos seamos y de lo que acordemos con el sitio. Cuantos más nos apuntemos, mejor lo podremos negociar. Os avisaremos del importe final antes de pedir nada.</p>
+  </div>
+</section>
+
+<section class="signup" id="apuntate">
+  <div class="wrap">
+    <div>
+      <p class="label">Apúntate</p>
+      <h2>¿Te vienes?</h2>
+      <p>Déjanos tu nombre y dinos si traes a alguien. Con esto cerramos números con el camping.</p>
+      <p>No hay que pagar nada todavía. Tenemos todos muchísimas ganas: ¡no faltes!</p>
+    </div>
+    <form id="f" novalidate>
+      <div id="fields" style="display:grid;gap:22px">
+        <label class="f" for="nombre">Nombre y apellidos
+          <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Como te conocíamos en clase" required>
+        </label>
+        <fieldset>
+          <legend>¿Vas a llevar a alguien?</legend>
+          <div class="choices">
+            <label><input type="radio" name="acompanante" id="ac-no" value="No" checked> Voy solo/a</label>
+            <label><input type="radio" name="acompanante" id="ac-si" value="Sí"> Sí, llevo a alguien</label>
+          </div>
+        </fieldset>
+        <div class="extra" id="extra">
+          <div class="row2">
+            <label class="f" for="cuantos">¿Cuántos?
+              <input type="number" id="cuantos" name="cuantos" min="1" max="10" value="1" inputmode="numeric">
+            </label>
+            <label class="f" for="quien">¿Quiénes?
+              <input type="text" id="quien" name="quien" placeholder="Mi pareja, mis dos hijos…">
+            </label>
+          </div>
+        </div>
+        <label class="f" for="nota">Algo más <span class="hint">(opcional: alergias, dudas…)</span>
+          <input type="text" id="nota" name="nota" placeholder="Soy vegetariano, llego por la tarde…">
+        </label>
+        <div class="msg" id="msg" role="status"></div>
+        <button class="btn" type="submit" id="send">¡Me apunto!</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Reunión de antiguos alumnos del Colegio Santa María de la Hispanidad · organizada por los propios alumnos</span><span>Sábado 1 de mayo · 13:00 · Camping La Alameda</span></div></footer>
+
+<script>
+{
+  // Web App de Google Apps Script que guarda cada inscripcion en la hoja compartida
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxouX3n-4pEMJhm-KqHch88RcGfK4cIFDL2GkEQ5ip2Y3GpIv33WOPcoUyhK3iEq5s/exec';
+  const $ = id => document.getElementById(id);
+  const extra = $("extra"), msg = $("msg"), send = $("send");
+  const toggle = () => extra.classList.toggle("on", $("ac-si").checked);
+  document.querySelectorAll('input[name=acompanante]').forEach(r => r.addEventListener("change", toggle));
+  toggle();
+
+  const show = (t, cls) => { msg.textContent = t; msg.className = "msg " + cls; };
+
+  $("f").addEventListener("submit", async e => {
+    e.preventDefault();
+    const nombre = $("nombre").value.trim();
+    if (nombre.length < 2) { show("Pon tu nombre para que sepamos quién eres 🙂", "err"); $("nombre").focus(); return; }
+    const si = $("ac-si").checked;
+    const cuantos = si ? Math.max(1, parseInt($("cuantos").value, 10) || 1) : 0;
+    const data = new URLSearchParams({
+      nombre,
+      acompanante: si ? "Sí" : "No",
+      cuantos: String(cuantos),
+      quien: si ? $("quien").value.trim() : "",
+      total: String(1 + cuantos),
+      nota: $("nota").value.trim()
+    });
+    send.disabled = true; send.textContent = "Enviando…";
+    const ok = () => {
+      const n = nombre.split(" ")[0];
+      $("fields").innerHTML = '<div class="done"><div class="e">🎉</div><h3></h3><p class="hint"></p></div>';
+      $("fields").querySelector("h3").textContent = "¡Apuntado, " + n + "!";
+      $("fields").querySelector("p").textContent = si
+        ? "Contamos contigo y " + cuantos + (cuantos === 1 ? " acompañante" : " acompañantes") + ". Nos vemos el 1 de mayo a las 13:00."
+        : "Contamos contigo. Nos vemos el 1 de mayo a las 13:00.";
+    };
+    const fail = () => {
+      send.disabled = false; send.textContent = "¡Me apunto!";
+      show("No se ha podido enviar. Revisa tu conexión y vuelve a intentarlo.", "err");
+    };
+    fetch(SCRIPT_URL, { method: "POST", mode: "no-cors", body: data }).then(ok, fail);
+  });
+}
+</script>
+</body>
+</html>
