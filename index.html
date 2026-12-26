@@ -96,6 +96,12 @@ form .btn{width:100%}
 .done{text-align:center;padding:30px 0}
 .done h3{font-size:30px;margin:0 0 8px}
 .done p{color:var(--soft);margin:0}
+.done .btn{margin-top:20px;width:auto}
+.group{margin-top:34px;border:1px solid var(--ink);padding:22px clamp(18px,3vw,30px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;align-items:center;background:rgba(251,246,233,.6)}
+.group h3{font-size:24px;margin:0 0 6px}
+.group p{margin:0;color:var(--soft);font-size:16px}
+.group .btn{white-space:nowrap}
+@media(max-width:820px){.group{grid-template-columns:minmax(0,1fr)}.group .btn{text-align:center}}
 
 footer{text-align:center;font-size:14px;padding:22px 0 26px;border-top:1px solid var(--ink);margin-top:10px}
 .below{height:28px}
@@ -316,6 +322,14 @@ footer{text-align:center;font-size:14px;padding:22px 0 26px;border-top:1px solid
         </form>
       </div>
     </div>
+    <div class="group">
+      <div>
+        <h3>Únete al grupo de WhatsApp</h3>
+        <p>Ahí avisaremos de todas las novedades: hora, menú, precio final… Ojo: el grupo es para estar al tanto; para apuntarte, rellena el formulario de arriba.</p>
+        <p style="margin-top:8px">¿Te has apuntado y luego no puedes venir, o quieres añadir a alguien? Habla con Pedro.</p>
+      </div>
+      <a class="btn" href="https://chat.whatsapp.com/KDlZH9vzqc1FwlveZVK0lu" target="_blank" rel="noopener">Entrar al grupo</a>
+    </div>
   </section>
 
   <footer class="mono">Reunión de la promoción 2017 · organizada por los propios alumnos · Sábado 1 de mayo · 13:00 · Camping Osuna</footer>
@@ -373,7 +387,7 @@ footer{text-align:center;font-size:14px;padding:22px 0 26px;border-top:1px solid
     send.disabled = true; send.textContent = "Enviando…";
     const ok = () => {
       const n = nombre.split(" ")[0];
-      $("fields").innerHTML = '<div class="done"><h3></h3><p></p></div>';
+      $("fields").innerHTML = '<div class="done"><h3></h3><p></p><a class="btn" href="https://chat.whatsapp.com/KDlZH9vzqc1FwlveZVK0lu" target="_blank" rel="noopener">Entrar al grupo de WhatsApp</a></div>';
       $("fields").querySelector("h3").textContent = "¡Apuntado, " + n + "!";
       $("fields").querySelector("p").textContent = (si
         ? "Contamos contigo y con " + cuantos + (cuantos === 1 ? " acompañante" : " acompañantes")
